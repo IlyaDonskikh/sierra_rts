@@ -6,7 +6,7 @@ A single-player real-time strategy game for mobile and desktop. Lead three build
 
 ## First orders
 
-1. Choose **Build HQ** and place the headquarters on a green dot. Builders will start gathering supplies and fuel.
+1. Tap the gold **Build HQ** marker or choose **HQ** and pick a green dot. Builders will start gathering supplies and fuel.
 2. Build **Barracks** to recruit riflemen. Add quarters for more troops and a workshop for armored cars.
 3. Select **Army** and **Seize radio**. Keep the defenders away for six seconds to win.
 
