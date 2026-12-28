@@ -1,6 +1,6 @@
 # Sierra · Blackout
 
-[Play Blackout](https://ilyadonskikh.github.io/sierra_rts_frontend/)
+[Play Blackout](https://ilyadonskikh.github.io/sierra_rts/)
 
 A single-player real-time strategy game for mobile and desktop. Lead three builders across a river valley after dark. Establish a base, defend it from raids and capture the radio station.
 
@@ -20,4 +20,4 @@ A single-player real-time strategy game for mobile and desktop. Lead three build
 
 The game uses WebGL 2. Download `index.html` for offline play.
 
-Other Sierra missions · [Radio Rebelde](https://ilyadonskikh.github.io/sierra_frontend/) · [Dead Air](https://ilyadonskikh.github.io/sierra_rpg_frontend/)
+Other Sierra missions · [Radio Rebelde](https://ilyadonskikh.github.io/sierra/) · [Dead Air](https://ilyadonskikh.github.io/sierra_rpg/)
